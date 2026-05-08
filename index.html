@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Wiki Linux: estrutura semântica, tabela de distribuições, comandos essenciais e informações sobre o kernel e principais distros.">
+  <title>Universo Linux | Wiki e Referência</title>
+  
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-flex">
+    <h1>🐧 Universo Linux</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#intro">Introdução</a></li>
+        <li><a href="#distros">Distribuições</a></li>
+        <li><a href="#comandos">Comandos</a></li>
+        <li><a href="#kernel">Kernel</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Seção Introdução (com a imagem Tux) -->
+  <section id="intro">
+    <h2>🐧 O que é o Kernel Linux?</h2>
+    <div class="intro-flex">
+      <div class="intro-text">
+        <p>O <strong>Kernel Linux</strong> é o coração do sistema operacional Linux. Criado por Linus Torvalds em 1991, ele gerencia recursos de hardware, processos, memória e dispositivos. Diferente de sistemas proprietários, o Linux é <strong>open source</strong> e segue o modelo de desenvolvimento colaborativo.</p>
+        <p>Hoje, ele está presente em servidores, supercomputadores, dispositivos móveis (Android) e desktops. A liberdade e flexibilidade que o Linux oferece inspiraram centenas de distribuições, cada uma adaptada a diferentes perfis de usuário.</p>
+        <p style="margin-top: 0.7rem;">🐧 O pinguim Tux é o mascote oficial do Linux, símbolo de simplicidade e diversão no universo do software livre.</p>
+      </div>
+      <figure class="tux-figure">
+        <!-- Imagem do Tux em SVG inline para não depender de assets externos -->
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='90' fill='%23333'/%3E%3Ccircle cx='65' cy='80' r='12' fill='white'/%3E%3Ccircle cx='135' cy='80' r='12' fill='white'/%3E%3Ccircle cx='65' cy='80' r='5' fill='black'/%3E%3Ccircle cx='135' cy='80' r='5' fill='black'/%3E%3Cpath d='M75 125 L125 125 L115 145 L100 160 L85 145 Z' fill='%23FFA500'/%3E%3Cpath d='M40 130 L70 115 L90 140 L40 160 Z' fill='%23555'/%3E%3Cpath d='M160 130 L130 115 L110 140 L160 160 Z' fill='%23555'/%3E%3Crect x='92' y='50' width='16' height='25' fill='%23777'/%3E%3C/svg%3E"
+             alt="Tux, o pinguim mascote do Linux" 
+             title="Tux - Mascote oficial do Linux">
+        <figcaption>🐧 Tux, símbolo do kernel Linux</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Seção do Coração: Tabela de Distribuições -->
+  <section id="distros">
+    <h2>📊 Tabela Comparativa: Distribuições Linux</h2>
+    <div class="table-wrapper">
+      <table class="distro-table">
+        <thead>
+          <tr>
+            <th>Nome da Distro</th>
+            <th>Base</th>
+            <th>Interface Padrão</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="badge-distro">
+              <span>🐧 Arch Linux</span>
+            </td>
+            <td>Rolling (Independente)</td>
+            <td>Nenhuma (customizável) / CLI</td>
+          </tr>
+          <tr>
+            <td class="badge-distro">
+              <span>🍃 Ubuntu</span>
+            </td>
+            <td>Debian</td>
+            <td>GNOME (personalizado)</td>
+          </tr>
+          <tr>
+            <td class="badge-distro">
+              <span>🌿 Linux Mint</span>
+            </td>
+            <td>Ubuntu / Debian</td>
+            <td>Cinnamon / XFCE</td>
+          </tr>
+          <tr>
+            <td class="badge-distro">
+              <span>⚡ Fedora Workstation</span>
+            </td>
+            <td>Fedora (RHEL upstream)</td>
+            <td>GNOME (vanilla)</td>
+          </tr>
+          <tr>
+            <td class="badge-distro">
+              <span>🐉 Debian</span>
+            </td>
+            <td>Debian (independente)</td>
+            <td>GNOME / XFCE / KDE (opcional)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top: 1rem; font-size: 0.9rem; color:#aaa;">※ Arch atende usuários avançados, enquanto Mint e Ubuntu são famosos pela facilidade. Fedora traz inovações recentes e Debian preza pela estabilidade.</p>
+  </section>
+
+  <!-- Seção Comandos Essenciais (article + pre/code) -->
+  <article id="comandos">
+    <h2>💻 Comandos Essenciais no Terminal</h2>
+    <p>O terminal é ferramenta poderosa. Abaixo listamos comandos básicos e avançados que todo usuário Linux deve conhecer. Use as tags <code>&lt;pre&gt;</code> e <code>&lt;code&gt;</code> para formatar no estilo "cara de Linux".</p>
+    
+    <div class="cmd-list">
+      <div>
+        <h3>📦 Gerenciamento de pacotes (APT/DNF/Pacman)</h3>
+        <div class="code-block">
+          <pre><code>sudo apt update          # Atualiza lista de pacotes (Debian/Ubuntu)
+sudo apt upgrade         # Atualiza todos os pacotes</code></pre>
+        </div>
+        <div class="code-block">
+          <pre><code>sudo pacman -Syu         # Arch: sincroniza e atualiza todo o sistema</code></pre>
+        </div>
+        <div class="code-block">
+          <pre><code>sudo dnf upgrade         # Fedora/RHEL: atualiza sistema</code></pre>
+        </div>
+      </div>
+      
+      <div>
+        <h3>📁 Navegação e manipulação de arquivos</h3>
+        <div class="code-block">
+          <pre><code>ls -la                   # Lista arquivos detalhadamente (incluindo ocultos)
+cd ~                     # Vai para o diretório home
+pwd                      # Mostra o caminho atual
+cp arquivo1 backup/      # Copia arquivo
+mv antigo.txt novo.txt   # Move ou renomeia</code></pre>
+        </div>
+      </div>
+      
+      <div>
+        <h3>⚙️ Informações do sistema e processos</h3>
+        <div class="code-block">
+          <pre><code>top                      # Monitor de processos em tempo real (interativo)
+htop                     # versão melhorada (instale se necessário)
+uname -a                 # Exibe informações do kernel
+df -h                    # Uso de disco em formato legível</code></pre>
+        </div>
+      </div>
+
+      <div>
+        <h3>🔐 Permissões e superusuário</h3>
+        <div class="code-block">
+          <pre><code>sudo comando             # Executa com privilégios de root
+chmod +x script.sh       # Torna o script executável</code></pre>
+        </div>
+      </div>
+      
+      <p><strong>Dica:</strong> combinando <code>grep</code>, <code>pipe</code> (<code>|</code>) e redirecionamentos, você extrai muito poder do terminal!</p>
+    </div>
+  </article>
+  
+  <!-- Seção sobre kernel -->
+  <section id="kernel">
+    <h2>🧠 Arquitetura do Kernel</h2>
+    <p>O Linux segue o modelo monolítico com módulos carregáveis. Isso significa que o kernel gerencia tudo em um único espaço de memória, mas permite adicionar drivers e funcionalidades sem reinicialização. Versões estáveis do kernel são numeradas no formato <strong>X.Y.Z</strong> (ex: 6.6.32).</p>
+    <p><strong>Curiosidade:</strong> Grandes empresas como Google, Intel e Red Hat contribuem ativamente para o desenvolvimento do kernel, que possui mais de 27 milhões de linhas de código.</p>
+    <div class="code-block">
+      <pre><code># Verifique a versão do seu kernel no terminal:
+uname -r</code></pre>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>🧑‍💻 Desenvolvido por <strong>Arley Alves de Sousa</strong> — apaixonado por software livre e tecnologias Unix-like.</p>
+  <p>📎 Acesse meu perfil no GitHub: 
+    <a href="https://github.com/arley-alves" target="_blank" rel="noopener noreferrer">https://github.com/arley-alves</a>
+  </p>
+  <p style="font-size: 0.8rem; margin-top: 1rem;">© 2026 Universo Linux — Wiki livre para referência de comandos e distribuições.</p>
+</footer>
+
+<!-- Botão de voltar ao topo -->
+<button id="backToTopBtn" class="back-to-top" aria-label="Voltar ao topo">⬆ Voltar ao topo</button>
+
+<!-- JavaScript externo -->
+<script src="script.js"></script>
+
+</body>
+</html>

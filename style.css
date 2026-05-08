@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #121212;
+  color: #e0e0e0;
+  font-family: system-ui, 'Segoe UI', 'Fira Code', monospace, 'Roboto', sans-serif;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+/* container principal para largura controlada */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+/* cabeçalho e navegação */
+.site-header {
+  background: #1e2a2e;
+  border-bottom: 4px solid #2e7d64;
+  border-radius: 0 0 20px 20px;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.header-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+h1 {
+  font-size: 2.2rem;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #b4ff9f, #4caf7f);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* menu nav */
+.nav-links {
+  display: flex;
+  gap: 1.8rem;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #cfe9df;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.4rem 0;
+  border-bottom: 2px solid transparent;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  border-bottom-color: #6fcf97;
+  color: #ffffff;
+}
+
+/* seções gerais */
+section, article {
+  margin-bottom: 3rem;
+  background: #1e1e1e;
+  border-radius: 28px;
+  padding: 1.8rem 2rem;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+  transition: transform 0.1s ease;
+}
+
+section:hover, article:hover {
+  transform: translateY(-2px);
+}
+
+h2 {
+  font-size: 1.8rem;
+  border-left: 6px solid #2ecc71;
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+  color: #d9f0e6;
+}
+
+h3 {
+  font-size: 1.4rem;
+  margin: 1rem 0 0.8rem 0;
+  color: #b9f6ca;
+}
+
+/* introdução com imagem tux */
+.intro-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.intro-text {
+  flex: 2;
+  font-size: 1.1rem;
+}
+
+.tux-figure {
+  flex: 1;
+  text-align: center;
+  background: #2c2c2c;
+  border-radius: 40px;
+  padding: 1rem;
+}
+
+.tux-figure img {
+  max-width: 180px;
+  width: 100%;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.5));
+}
+
+.tux-figure figcaption {
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  color: #aaa;
+}
+
+/* tabela responsiva */
+.table-wrapper {
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.distro-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', system-ui, monospace;
+  background: #252525;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.distro-table th, .distro-table td {
+  padding: 1rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+.distro-table th {
+  background: #0f2c24;
+  color: #c2f0d6;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.distro-table tr:hover {
+  background: #2e3b32;
+}
+
+.badge-distro {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+/* área de comandos pre/code */
+.code-block {
+  background: #0a0c10;
+  border-radius: 18px;
+  padding: 1rem;
+  margin: 1.2rem 0;
+  border-left: 5px solid #2ecc71;
+  overflow-x: auto;
+}
+
+pre {
+  margin: 0;
+  font-family: 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 0.95rem;
+}
+
+code {
+  font-family: inherit;
+  background: #1e2a24;
+  padding: 0.2rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  color: #c3e88d;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+  color: #d4f1f9;
+}
+
+.cmd-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* rodapé */
+footer {
+  background: #0f191c;
+  border-radius: 28px;
+  padding: 1.8rem 2rem;
+  margin-top: 2rem;
+  text-align: center;
+  border-top: 2px solid #2e7d64;
+}
+
+footer a {
+  color: #85e0a3;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  color: #c2ffb0;
+}
+
+/* botão de voltar ao topo */
+.back-to-top {
+  position: fixed;
+  bottom: 1.8rem;
+  right: 1.8rem;
+  background: #2ecc71;
+  border: none;
+  border-radius: 50px;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  color: #121212;
+  cursor: pointer;
+  font-family: monospace;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: 0.2s;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 999;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.back-to-top:hover {
+  background: #239b55;
+  transform: scale(1.02);
+}
+
+/* responsividade */
+@media (max-width: 700px) {
+  .container {
+    padding: 0.8rem 1.2rem;
+  }
+  h1 {
+    font-size: 1.7rem;
+  }
+  .nav-links {
+    gap: 1rem;
+  }
+  .intro-flex {
+    flex-direction: column;
+  }
+  section, article {
+    padding: 1.2rem;
+  }
+}
